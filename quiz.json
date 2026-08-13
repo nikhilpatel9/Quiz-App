@@ -1,0 +1,158 @@
+[
+  {
+    "id": "1",
+    "title": "General Science",
+    "questions": [
+      {
+        "id": 101,
+        "type": "radio",
+        "question": "What is the chemical symbol for water?",
+        "options": ["H2O", "CO2", "O2", "NaCl"],
+        "answer": "H2O"
+      },
+      {
+        "id": 102,
+        "type": "radio",
+        "question": "The Sun is a planet.",
+        "options": ["True", "False"],
+        "answer": "False"
+      },
+      {
+        "id": 103,
+        "type": "text",
+        "question": "What gas do plants absorb for photosynthesis?",
+        "answer": "Carbon dioxide"
+      },
+      {
+        "id": 104,
+        "type": "radio",
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Earth", "Mars", "Jupiter", "Venus"],
+        "answer": "Mars"
+      },
+      {
+        "id": 105,
+        "type": "number",
+        "question": "How many bones are in the adult human body?",
+        "answer": 206
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "World Geography",
+    "questions": [
+      {
+        "id": 201,
+        "type": "radio",
+        "question": "What is the capital of France?",
+        "options": ["London", "Berlin", "Paris", "Madrid"],
+        "answer": "Paris"
+      },
+      {
+        "id": 202,
+        "type": "text",
+        "question": "Which ocean is the largest by surface area?",
+        "answer": "Pacific Ocean"
+      },
+      {
+        "id": 203,
+        "type": "radio",
+        "question": "Mount Everest is located in Africa.",
+        "options": ["True", "False"],
+        "answer": "False"
+      },
+      {
+        "id": 204,
+        "type": "radio",
+        "question": "Which country has the largest population?",
+        "options": ["USA", "India", "China", "Russia"],
+        "answer": "India"
+      },
+      {
+        "id": 205,
+        "type": "number",
+        "question": "How many continents are there on Earth?",
+        "answer": 7
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Computer Science",
+    "questions": [
+      {
+        "id": 301,
+        "type": "radio",
+        "question": "What does CPU stand for?",
+        "options": ["Central Processing Unit", "Central Program Utility", "Computer Personal Unit"],
+        "answer": "Central Processing Unit"
+      },
+      {
+        "id": 302,
+        "type": "radio",
+        "question": "HTML is a programming language.",
+        "options": ["True", "False"],
+        "answer": "False"
+      },
+      {
+        "id": 303,
+        "type": "text",
+        "question": "What symbol is used for single-line comments in Python?",
+        "answer": "#"
+      },
+      {
+        "id": 304,
+        "type": "radio",
+        "question": "Which of these is a database management system?",
+        "options": ["MySQL", "HTML", "CSS", "Python"],
+        "answer": "MySQL"
+      },
+      {
+        "id": 305,
+        "type": "number",
+        "question": "How many bits are in a single byte?",
+        "answer": 8
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "History",
+    "questions": [
+      {
+        "id": 401,
+        "type": "radio",
+        "question": "Who was the first President of the United States?",
+        "options": ["Thomas Jefferson", "Abraham Lincoln", "George Washington"],
+        "answer": "George Washington"
+      },
+      {
+        "id": 402,
+        "type": "radio",
+        "question": "The Titanic sank in the year 1912.",
+        "options": ["True", "False"],
+        "answer": "True"
+      },
+      {
+        "id": 403,
+        "type": "text",
+        "question": "Which ancient civilization built the pyramids of Giza?",
+        "answer": "Egyptians"
+      },
+      {
+        "id": 404,
+        "type": "radio",
+        "question": "In which year did World War II end?",
+        "options": ["1940", "1945", "1950", "1939"],
+        "answer": "1945"
+      },
+      {
+        "id": 405,
+        "type": "number",
+        "question": "In what century did the French Revolution start?",
+        "answer": 18
+      }
+    ]
+  }
+]

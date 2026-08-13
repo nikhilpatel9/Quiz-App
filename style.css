@@ -1,0 +1,180 @@
+/* --- CSS Reset & Layout Setup --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* --- App Container & Cards --- */
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  position: relative;
+}
+
+/* Base View Styling */
+.card h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* --- Topics List (Div 1) --- */
+#topics-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+/* Clickable topic paragraphs styled like buttons */
+#topics-list p {
+  background-color: #eef2f5;
+  color: #2c3e50;
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+#topics-list p:hover {
+  background-color: #4a90e2;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.25);
+}
+
+/* --- Quiz View (Div 2) --- */
+#quiz-view {
+  display: flex;
+  flex-direction: column;
+}
+
+#score {
+  font-weight: 700;
+  color: #7f8c8d;
+  text-align: right;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+#question {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+/* --- Options Container --- */
+#option {
+  margin-bottom: 25px;
+}
+
+/* Text & Number Inputs */
+#option input[type="text"],
+#option input[type="number"] {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#option input[type="text"]:focus,
+#option input[type="number"]:focus {
+  border-color: #4a90e2;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.radio-option:hover {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.radio-option input[type="radio"] {
+  margin-right: 12px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.radio-option label {
+  cursor: pointer;
+  font-size: 1rem;
+  color: #334155;
+  width: 100%;
+}
+
+button {
+  background-color: #4a90e2;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 8px;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+button:active {
+  transform: scale(0.99);
+}
+
+#next-btn {
+  background-color: #2ecc71;
+}
+
+#next-btn:hover {
+  background-color: #27ae60;
+}
+
+/* --- Feedback Message --- */
+#res {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Utility class for toggling display */
+.hidden {
+  display: none !important;
+}
